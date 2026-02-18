@@ -1,5 +1,5 @@
 def build(gen, env):
-    for isa in ['riscv32', 'riscv64']:
+    for isa in env['ALL_ISAS']:
         for sf in [True, False]:
             env = env.new(isa, sf)
             env['CXXFLAGS'] += [
